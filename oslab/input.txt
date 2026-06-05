@@ -1,0 +1,16 @@
+$DEFINE MAX_USERS 100
+$DEFINE TRUE 1
+$DEFINE FALSE 0
+$DEFINE GREETING "Hello, World!"
+
+int current_users = 50;
+int is_full = FALSE;
+
+if (current_users >= MAX_USERS) {
+    is_full = TRUE;
+} else {
+    printf(GREETING);
+}
+
+// Ensure FALSEHOOD is not replaced!
+int FALSEHOOD = 99;

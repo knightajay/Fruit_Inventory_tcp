@@ -1,0 +1,1 @@
+This is a dummy file on the server. It contains secret server data.
